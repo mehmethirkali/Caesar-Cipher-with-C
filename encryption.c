@@ -14,7 +14,7 @@ void encrypt(int d) {
         for ( char_counter; char_counter < 61; char_counter++) {
             if (txt == alphabet[char_counter]) {
                
-                if (char_counter + d > 61) {
+                if (char_counter + d >= 61) {
                     txt = alphabet[char_counter + d - 61];
                     printf("%c", txt);
                 } else {
